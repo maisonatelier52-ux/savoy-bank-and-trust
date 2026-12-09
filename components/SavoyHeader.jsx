@@ -501,7 +501,7 @@ export default function SavoyHeader({ phase = 4 }) {
     // { name: "LEADERSHIP", href: "/leadership" },
     // { name: "COMMUNITY IMPACT", href: "/community-impact" },
     { name: "CONTACT US", href: "/contact-us" },
-    {name: "E-BANKING", href: "/e-banking"},
+    {name: "E-BANKING", href: "https://app.britanniabanktrust.com/apps/OnlineBanking/#/AuthenticationMA/frmLogin"},
     
   ];
 

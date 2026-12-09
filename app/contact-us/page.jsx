@@ -2514,8 +2514,9 @@ export default function ContactUs() {
           </div>
           <div style={{ ...fadeUp(detailInView, "0.15s") }} className="flex flex-col gap-5 md:gap-6 max-w-lg">
             {[
-              ["Email",       "info@savoybankandtrust.com", "mailto:info@savoybankandtrust.com"],
-              ["Location",    "Nassau, The Bahamas",        null],
+              ["Email",       "info@savoybanktrust.com", "mailto:info@savoybanktrust.com"],
+              ["Tel.", "+1 242 397 7500", "tel:+12423977500"],
+              ["Office", "Savoy Bank & Trust, Caves Village 2, West Bay Street, P.O. Box N-3917, Nassau, Bahamas", null],
               ["Regulated By","Securities Commission of The Bahamas", null],
             ].map(([k, v, href]) => (
               <div key={k} className="flex gap-4 md:gap-6 items-start border-l border-white/20 pl-4 md:pl-5">

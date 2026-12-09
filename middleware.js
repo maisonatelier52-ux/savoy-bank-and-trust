@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 export function middleware(request) {
-  const blockedRoutes = ["/company-overview", "/cookies","/privacy-policy","/leadership", "/community-impact"];
+  const blockedRoutes = ["/e-banking", "/company-overview", "/cookies","/privacy-policy","/leadership", "/community-impact"];
 
   if (blockedRoutes.includes(request.nextUrl.pathname)) {
     // return NextResponse.redirect(new URL("/", request.url));

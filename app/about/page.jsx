@@ -3404,7 +3404,7 @@ export default function About() {
 
           <div style={fadeUp(ctaInView,"0.35s")} className="mt-10 flex flex-col sm:flex-row gap-4 items-center">
             <a
-              href="mailto:info@savoybankandtrust.com"
+              href="mailto:info@savoybanktrust.com"
               style={{ fontFamily:sans, fontSize:"0.72rem", letterSpacing:"0.18em" }}
               className="inline-flex items-center gap-3 uppercase text-white no-underline border border-white px-8 py-3 transition-all duration-300 hover:border-white hover:bg-white/5"
             >

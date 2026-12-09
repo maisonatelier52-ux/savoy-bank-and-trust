@@ -496,7 +496,7 @@ export default function Philanthropy() {
           </p>
 
           <a
-            href="mailto:info@savoybankandtrust.com"
+            href="mailto:info@savoybanktrust.com"
             style={{
               ...fadeUp(ctaInView, "0.35s"),
               fontFamily: sans,
@@ -505,7 +505,7 @@ export default function Philanthropy() {
             }}
             className="mt-10 inline-flex items-center gap-3 uppercase text-white no-underline border border-white/30 px-6 md:px-8 py-3 transition-all duration-300 hover:border-white hover:bg-white/5 break-all md:break-normal text-center"
           >
-            info@savoybankandtrust.com
+            info@savoybanktrust.com
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="flex-shrink-0">
               <path
                 d="M1 7h12M8 3l5 4-5 4"

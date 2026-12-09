@@ -765,11 +765,11 @@ export default function BrandFooterSection() {
             {/* Registered office */}
             <div className="flex flex-col gap-1 text-xs text-white font-thin max-w-[260px]">
               <p className="uppercase tracking-widest text-[13px] mb-1">
-                Registered Office
+                Office
               </p>
               <p>Savoy Bank &amp; Trust</p>
-              <p>Nassau, New Providence</p>
-              <p>The Bahamas</p>
+              <p>Caves Village 2, West Bay Street,</p>
+              <p>P.O. Box N-3917, Nassau, Bahamas</p>
             </div>
 
             {/* Contact */}
@@ -784,10 +784,10 @@ export default function BrandFooterSection() {
                 info@savoybanktrust.com
               </a>
               <a
-                href="tel:+12425000000"
+                href="tel:+12423977500"
                 className="hover:text-white/80 transition-colors no-underline mt-1"
               >
-                +1 (242) 500-0000
+                Tel. +1 242 397 7500
               </a>
             </div>
           </div>
